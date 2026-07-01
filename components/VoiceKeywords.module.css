@@ -1,0 +1,82 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  background: radial-gradient(circle at center, #0f0f1a 0%, #05050a 100%);
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  padding: 24px;
+}
+
+.orb {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    transform 0.08s ease-out,
+    box-shadow 0.15s ease-out;
+  user-select: none;
+}
+
+.orbThinking {
+  animation: pulse 1s infinite;
+}
+
+.orbIcon {
+  font-size: 40px;
+}
+
+.statusText {
+  font-size: 15px;
+  opacity: 0.7;
+  letter-spacing: 0.3px;
+}
+
+.keywordRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  max-width: 480px;
+  min-height: 40px;
+}
+
+.chip {
+  padding: 8px 18px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.5);
+  font-size: 14px;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+  animation: chipIn 0.35s ease-out forwards;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes chipIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
